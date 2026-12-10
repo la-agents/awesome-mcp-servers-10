@@ -1,0 +1,15 @@
+slug: ultra
+title: Ultra
+description: Hosted remote MCP server for a team's Ultra workspace, connecting tools with permissions and access logs and holding company and private knowledge.
+url: https://github.com/ultramcp/ultra-plugins
+homepage: https://www.ultramcp.com
+tags:
+  - mcp
+  - knowledge-base
+  - productivity
+category: productivity
+author: ultramcp
+installations:
+  remote:
+    type: http
+    url: https://www.ultramcp.com/mcp

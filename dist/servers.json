@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "generated_at": "2026-12-10T10:58:28Z",
-  "count": 389,
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -118,6 +118,28 @@
       "source": "Local Servers",
       "docker": "ghcr.io/sandbaseai/sandbase-harness-mcp:0.3.8",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "ultra",
+      "display_name": "Ultra",
+      "slug": "ultra",
+      "title": "Ultra",
+      "description": "Hosted remote MCP server for a team's Ultra workspace, connecting tools with permissions and access logs and holding company and private knowledge.",
+      "url": "https://github.com/ultramcp/ultra-plugins",
+      "tags": [
+        "mcp",
+        "knowledge-base",
+        "productivity"
+      ],
+      "category": "productivity",
+      "author": "ultramcp",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://www.ultramcp.com/mcp"
+        }
+      },
+      "source": "Local Servers"
     },
     {
       "name": "worklittle-jobs",
